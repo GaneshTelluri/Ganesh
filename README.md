@@ -1,5 +1,5 @@
 # Ganesh
-# Hi, I'm Ganesh 👋
+# Hi, I'm Ganesh 
 
 ## About Me
 - B.Tech Graduate
@@ -15,6 +15,7 @@
 - MySQL
 - Git & GitHub
 - REST APIs
+-Oracle
 
 ## Projects
 
@@ -25,3 +26,6 @@
 ### Real-Time Contactless Health Estimation System
 - Built using facial video analysis
 - Focused on health parameter estimation
+### User Authentication System
+-Built secure login and registration system using Spring Security & JWT.
+-Implemented role-based access, validations, and encrypted passwords.
