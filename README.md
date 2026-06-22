@@ -28,4 +28,5 @@
 - Focused on health parameter estimation
 ### User Authentication System
 -Built secure login and registration system using Spring Security & JWT.
+
 -Implemented role-based access, validations, and encrypted passwords.
